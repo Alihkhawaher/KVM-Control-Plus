@@ -460,7 +460,7 @@ mod tests {
 
     #[test]
     fn backwards_cable_is_named() {
-        // What OFFICE-PC showed on 2026-10-28: no ports, only the CH9329 end present.
+        // What a test PC showed on 2026-10-28: no ports, only the CH9329 end present.
         let why = explain_missing_cable(&[], &sighting(&[], &[TARGET])).unwrap();
         assert!(why.contains("backwards"), "{why}");
         assert!(why.contains(TARGET), "{why}");

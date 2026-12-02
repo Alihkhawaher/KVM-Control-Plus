@@ -161,7 +161,9 @@ the default dynamic CRT, "one file" would only be true on a machine that already
 happened to have the redistributable installed. Static CRT costs ~170 KB.
 
 Build with plain `cargo build --release`; the flags come from `.cargo/config.toml`
-and apply automatically.
+and apply automatically. For a build you publish, run `tools/build-release.ps1` instead:
+it adds the same flags plus `--remap-path-prefix`, so the .exe doesn't carry the build
+PC's user folder or project path, and it checks the result.
 
 ## The icon
 
